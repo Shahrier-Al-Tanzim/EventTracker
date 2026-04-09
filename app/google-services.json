@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "717236896115",
+    "project_id": "eventtracker-ff142",
+    "storage_bucket": "eventtracker-ff142.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:717236896115:android:0700b5fa85a371b1790506",
+        "android_client_info": {
+          "package_name": "com.example.eventtrackerapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCYwm1HfsfZAkq67J9TYtIx6lnzaTYQEFk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
